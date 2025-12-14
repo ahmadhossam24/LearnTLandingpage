@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>AI Language Test Generator | Interactive MCQs with Voice & Images</title>
+  <meta name="description" content="Create interactive language tests with MCQs, clickable images, AI voice pronunciation, and character dialogues. Designed for language teachers and students." />
+  <meta name="keywords" content="language test generator, MCQ generator, AI voice learning, language teaching tools, interactive quizzes" />
+  <meta name="author" content="Your Project Name" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AI Language Test Generator" />
+  <meta property="og:description" content="Interactive MCQs, clickable images, AI pronunciation, and dialogues for language learning." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --secondary: #111827;
+      --bg: #f9fafb;
+      --text: #1f2933;
+      --muted: #6b7280;
+      --card: #ffffff;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      padding: 80px 20px 100px;
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      max-width: 900px;
+      margin: 0 auto 20px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      opacity: 0.95;
+    }
+
+    .cta-btn {
+      background: white;
+      color: var(--primary);
+      padding: 16px 32px;
+      border-radius: 999px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      display: inline-block;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 50px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .feature-card {
+      background: var(--card);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    .feature-card h3 {
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .feature-card p {
+      color: var(--muted);
+    }
+
+    .demo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .demo img {
+      width: 100%;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .testimonial {
+      background: var(--card);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    .testimonial p {
+      font-style: italic;
+      margin-bottom: 15px;
+    }
+
+    .testimonial span {
+      font-weight: 600;
+      color: var(--secondary);
+    }
+
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 80px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    /* Simple animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Generate Interactive Language Tests in Minutes</h1>
+    <p>
+      Create smart MCQs with clickable images, AI voice pronunciation, and
+      engaging character dialogues — all designed to help students learn
+      faster and remember more.
+    </p>
+    <a href="#signup" class="cta-btn">Sign up for free trial</a>
+  </header>
+
+  <!-- FEATURES -->
+  <section>
+    <h2 class="section-title">What This Tool Does</h2>
+    <div class="features">
+      <div class="feature-card fade-in">
+        <h3>Smart MCQ Generator</h3>
+        <p>
+          Automatically generate multiple-choice questions from your lessons
+          with clean HTML output.
+        </p>
+      </div>
+      <div class="feature-card fade-in">
+        <h3>Clickable Images</h3>
+        <p>
+          Turn images into interactive learning elements that respond to
+          student actions.
+        </p>
+      </div>
+      <div class="feature-card fade-in">
+        <h3>AI Voice Pronunciation</h3>
+        <p>
+          Students click a word or image and instantly hear natural AI
+          pronunciation.
+        </p>
+      </div>
+      <div class="feature-card fade-in">
+        <h3>Character Dialogues</h3>
+        <p>
+          Bring lessons to life using short dialogues between characters for
+          real-world context.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section>
+    <h2 class="section-title">See It in Action</h2>
+    <div class="demo">
+      <div class="fade-in">
+        <p>
+          Preview how teachers generate tests and how students interact with
+          images, questions, and AI voice in a simple browser-based interface.
+        </p>
+      </div>
+      <img src="https://via.placeholder.com/800x450" alt="Demo screenshot of AI language test generator" class="fade-in" />
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section>
+    <h2 class="section-title">What Teachers Say</h2>
+    <div class="testimonials">
+      <div class="testimonial fade-in">
+        <p>
+          “This tool completely changed how I create tests. My students are
+          more engaged than ever.”
+        </p>
+        <span>Language Teacher</span>
+      </div>
+      <div class="testimonial fade-in">
+        <p>
+          “The clickable images and AI voice make vocabulary practice much
+          more effective.”
+        </p>
+        <span>ESL Instructor</span>
+      </div>
+      <div class="testimonial fade-in">
+        <p>
+          “I can generate a full interactive test in minutes instead of
+          hours.”
+        </p>
+        <span>Curriculum Designer</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNUP -->
+  <section id="signup">
+    <h2 class="section-title">Start Your Free Trial</h2>
+    <p style="text-align:center; max-width:600px; margin:0 auto 30px; color:var(--muted);">
+      Try the tool for free and see how interactive tests can transform your
+      language teaching.
+    </p>
+    <div style="text-align:center;">
+      <a href="#" class="cta-btn">Get Started for Free</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Your Project Name. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Fade-in on scroll
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
